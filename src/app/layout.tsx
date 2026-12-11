@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     canonical: "https://www.fanith.com",
   },
   verification: {
-    google: "NuzrfCBkMnKxUWqtc90k75r1a0AmcO4Fq7sfQNDU0XM",
+    google: "kFOkQWQf-7p4NMQl4oiIhKsuTYDYTBQJS1QdJyS2qsk",
   },
 };
 
