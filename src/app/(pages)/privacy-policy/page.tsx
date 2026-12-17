@@ -3,8 +3,16 @@
 import { privacyPolicy } from "@/src/lib/data";
 import { motion } from "framer-motion";
 import { Cookie, Eye, Lock, Mail, Shield, Users } from "lucide-react";
+import { Metadata } from "next";
 
-
+export const metadata: Metadata = {
+  title: 'Privacy Policy | Fanith – Data Protection & Privacy',
+  description:
+    'Read Fanith’s Privacy Policy to understand how we collect, use, store, and protect your personal information when you use our cricket fan community app and website.',
+  alternates: {
+    canonical: 'https://www.fanith.com/privacy-policy',
+  },
+}
 
 const containerVariants = {
   hidden: { opacity: 0 },
