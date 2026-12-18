@@ -30,6 +30,32 @@ export const metadata: Metadata = {
   icons: {
     icon: "/favicon.ico",
   },
+  openGraph: {
+    title: "Fanith – Live IPL Fan Rooms, Chat & Cricket Fan Community App",
+    description:
+      "Join Fanith and experience live IPL fan rooms, cricket chats, FanDom points, FanPedia and an engaging cricket fan community.",
+    url: "https://www.fanith.com/",
+    siteName: "Fanith",
+    images: [
+      {
+        url: "assets/images/mobileImage.png",
+        width: 1200,
+        height: 630,
+        alt: "Fanith Cricket Fan Community App",
+      },
+    ],
+    locale: "en_IN",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Fanith – Live IPL Fan Rooms, Chat & Cricket Fan Community App",
+    description:
+      "Join Fanith for live IPL fan rooms, cricket chats, FanDom points and an exciting cricket fan community.",
+    images: [
+      "assets/images/mobileImage.png",
+    ],
+  },
   alternates: {
     canonical: "https://www.fanith.com",
   },

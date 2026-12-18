@@ -68,5 +68,39 @@ export default async function Page({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
-  return <BlogDetail slug={slug} />;
+    const breadcrumbLd = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      {
+        "@type": "ListItem",
+        position: 1,
+        name: "Home",
+        item: "https://www.fanith.com/",
+      },
+      {
+        "@type": "ListItem",
+        position: 2,
+        name: "Blog",
+        item: "https://www.fanith.com/blog",
+      },
+      {
+        "@type": "ListItem",
+        position: 3,
+        name: slug,
+        item: `https://www.fanith.com/blog/${slug}`,
+      },
+    ],
+  };
+  return (
+    <>
+    <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(breadcrumbLd).replace(/</g, "\\u003c"),
+        }}
+      />
+    <BlogDetail slug={slug} />
+    </>
+  );
 }

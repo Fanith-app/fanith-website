@@ -1,5 +1,5 @@
-import type { Metadata } from "next";
 import FanPediaView from "@/src/components/fanpedia/FanPediaView";
+import type { Metadata } from "next";
 
 /**
  * Fan Pedia hub — /fanpedia.
@@ -16,6 +16,35 @@ export const metadata: Metadata = {
   alternates: { canonical: "https://www.fanith.com/fanpedia" },
 };
 
+const breadcrumbSchema = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.fanith.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Fan Pedia",
+      "item": "https://www.fanith.com/fanpedia"
+    }
+  ]
+};
+
 export default function FanPediaPage() {
-  return <FanPediaView />;
+  return (
+    <>
+    <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(breadcrumbSchema).replace(/</g, "\\u003c"),
+        }}
+      />
+    <FanPediaView />
+    </>
+  );
 }

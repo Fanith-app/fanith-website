@@ -14,9 +14,35 @@ export const metadata: Metadata = {
   },
 };
 
+const breadcrumbSchema = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.fanith.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Features",
+      "item": "https://www.fanith.com/features"
+    }
+  ]
+};
+
 export default function FeaturesPage() {
   return (
-    <main className="w-full bg-[linear-gradient(121deg,rgba(158,29,29,0)_-23.79%,#0E0E0E_18.36%,#0E0E0E_79.09%,rgba(158,29,29,0)_124.81%)]">
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(breadcrumbSchema).replace(/</g, "\\u003c"),
+        }}
+      />
+      <main className="w-full bg-[linear-gradient(121deg,rgba(158,29,29,0)_-23.79%,#0E0E0E_18.36%,#0E0E0E_79.09%,rgba(158,29,29,0)_124.81%)]">
       <Banner
         title="The Ultimate Experience for Every Sports Fan"
         description="Explore everything Fanith offers — from live match chat rooms to FanDom rewards and FanPedia player insights."
@@ -66,5 +92,6 @@ export default function FeaturesPage() {
       />
 
     </main>
+    </>
   );
 }

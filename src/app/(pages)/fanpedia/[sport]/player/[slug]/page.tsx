@@ -164,8 +164,9 @@ export default async function PlayerPage({
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Fan Pedia", item: `${SITE_URL}/fanpedia` },
-      { "@type": "ListItem", position: 2, name: player.fullName, item: canonical },
+      { "@type": "ListItem", position: 1, name: "Home", item: `${SITE_URL}`},
+      { "@type": "ListItem", position: 2, name: "Fan Pedia", item: `${SITE_URL}/fanpedia` },
+      { "@type": "ListItem", position: 3, name: player.fullName, item: canonical },
     ],
   };
 

@@ -1,7 +1,5 @@
-import { Metadata } from 'next';
-import Image from 'next/image';
+import BrandCollaborationForm from '@/src/components/BrandCollaborationForm';
 import {
-  ArrowRight,
   BarChart3,
   CalendarDays,
   Crosshair,
@@ -15,17 +13,17 @@ import {
   MessageCircle,
   MessageSquare,
   ShoppingBag,
-  Trophy,
   TrendingUp,
+  Trophy,
   Twitter,
   UserRound,
   UsersRound,
-  Zap,
+  Zap
 } from 'lucide-react';
+import { Metadata } from 'next';
 import { Inter, Outfit } from 'next/font/google';
+import Image from 'next/image';
 import Link from 'next/link';
-import React from 'react';
-import BrandCollaborationForm from '@/src/components/BrandCollaborationForm';
 
 const outfitExtraBold = Outfit({
   subsets: ['latin'],
@@ -48,6 +46,25 @@ export const metadata: Metadata = {
   alternates: {
     canonical: 'https://www.fanith.com/brand-collaboration',
   },
+};
+
+const breadcrumbSchema = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.fanith.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Brand Collaboration",
+      "item": "https://www.fanith.com/brand-collaboration"
+    }
+  ]
 };
 
 const page = () => {
@@ -106,6 +123,13 @@ const page = () => {
   ];
 
   return (
+    <>
+    <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(breadcrumbSchema).replace(/</g, "\\u003c"),
+        }}
+      />
     <main className={`${inter.className} bg-black text-white`}>
       <section className="relative min-h-[calc(100vh-110px)] overflow-hidden bg-black">
         <div
@@ -251,6 +275,7 @@ const page = () => {
         </div>
       </section>
     </main>
+    </>
   );
 };
 
