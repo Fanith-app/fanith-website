@@ -20,7 +20,7 @@ export default function WhyPeopleLoveFanith() {
           src="/assets/images/Stadium_is_Filling_Fast.webp" // replace with your image
           alt="Stadium Background"
           fill
-          priority
+          loading="lazy" decoding="async"
           className="object-cover"
         />
         <div className="absolute inset-0 bg-black/60" />
@@ -68,7 +68,7 @@ export default function WhyPeopleLoveFanith() {
     px-8 py-6
   ">
 
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-6 text-center items-center items-stretch">
+            <div className="grid grid-cols-2 md:grid-cols-4 gap-6 text-center items-center">
 
               {/* Item 1 */}
               <div className="flex flex-col items-center justify-center space-y-2 md:border-r-2 md:border-white/50 px-2 h-full">
@@ -80,7 +80,7 @@ export default function WhyPeopleLoveFanith() {
 
               {/* Item 2 */}
               <div className="flex flex-col items-center justify-center space-y-2 md:border-r-2 md:border-white/50 px-2 h-full">
-                <div><img src="/assets/svg/watch-matches.svg" alt="Best place to watch matches together" className="w-11 h-full" /></div>
+                <div><img src="/assets/svg/watch-matches.svg" alt="Best place to watch matches together" className="w-11 h-full" loading="lazy" decoding="async" /></div>
                 <p className="text-[#c3c3c3] text-md tracking-wider">
                   Best place to watch matches together
                 </p>
@@ -88,7 +88,7 @@ export default function WhyPeopleLoveFanith() {
 
               {/* Item 3 */}
               <div className="flex flex-col items-center justify-center space-y-2 md:border-r-2 md:border-white/50 px-2 h-full">
-                <div><img src="/assets/svg/stats-and-chats.svg" alt="Stats + chat in one screen" className="w-11 h-full" /></div>
+                <div><img src="/assets/svg/stats-and-chats.svg" alt="Stats + chat in one screen" className="w-11 h-full" loading="lazy" decoding="async" /></div>
                 <p className="text-[#c3c3c3] text-md tracking-wider">
                   Stats + chat in one screen
                 </p>
@@ -96,7 +96,7 @@ export default function WhyPeopleLoveFanith() {
 
               {/* Item 4 */}
               <div className="flex flex-col items-center justify-center space-y-2 px-2 h-full">
-                <div><img src="/assets/svg/watching-with-friends.svg" alt="Feels like watching with friends" className="w-11 h-full" /></div>
+                <div><img src="/assets/svg/watching-with-friends.svg" alt="Feels like watching with friends" className="w-11 h-full" loading="lazy" decoding="async" /></div>
                 <p className="text-[#c3c3c3] text-md tracking-wider">
                   Feels like watching with friends
                 </p>
@@ -125,7 +125,7 @@ export default function WhyPeopleLoveFanith() {
           className="mt-7"
         >
           <div className="flex justify-center items-center gap-3">
-            <span><a href="https://play.google.com/store/apps/details?id=com.fanithapp" rel="noopener noreferrer" target="_blank" className="href"><img src="/assets/images/Google-Play-Features.png" alt="Google Play Store" className="h-auto w-auto cursor-pointer" /></a></span>{" "}<span><a href="https://apps.apple.com/in/app/fanith/id6760101126" className="href" rel="noopener noreferrer" target="_blank"><img src="/assets/images/App-Store-Features.png" alt="App Store" className="h-auto w-auto cursor-pointer" /></a></span>
+            <span><a href="https://play.google.com/store/apps/details?id=com.fanithapp" rel="noopener noreferrer" target="_blank" className="href"><img src="/assets/images/Google-Play-Features.png" alt="Google Play Store" className="h-auto w-auto cursor-pointer" loading="lazy" decoding="async" /></a></span>{" "}<span><a href="https://apps.apple.com/in/app/fanith/id6760101126" className="href" rel="noopener noreferrer" target="_blank"><img src="/assets/images/App-Store-Features.png" alt="App Store" className="h-auto w-auto cursor-pointer" loading="lazy" decoding="async" /></a></span>
           </div>
         </motion.div>
 

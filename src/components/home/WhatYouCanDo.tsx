@@ -42,8 +42,8 @@ export default function WhatYouCanDo() {
               alt="Fans enjoying match"
               fill
             className="object-cover"
+            loading="lazy" decoding="async"
             sizes="(min-width: 1024px) 50vw, 100vw"
-            priority
             />
           </div>
 
@@ -69,7 +69,7 @@ export default function WhatYouCanDo() {
                 >
                   {/* Icon */}
                   <div className="flex h-10 w-10 items-center justify-center rounded-full bg-red-900/30 text-red-500">
-                    <img src={item.icon} />
+                    <img src={item.icon} loading="lazy" decoding="async" />
                   </div>
 
                   {/* Text */}

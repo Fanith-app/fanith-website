@@ -53,6 +53,36 @@ export async function generateMetadata({
       alternates: {
         canonical: `https://www.fanith.com/blog/${slug}`,
       },
+      openGraph: {
+      title: blog?.title || "Fanith Blog",
+      description:
+        blog?.metaDescription ||
+        blog?.description ||
+        "Latest cricket updates and match reports from Fanith.",
+      url: `https://www.fanith.com/blog/${slug}`,
+      siteName: "Fanith",
+      images: [
+        {
+          url: blog?.image || "/assets/images/blog/fanith_blog_alternate_image.webp",
+          width: 1200,
+          height: 630,
+          alt: blog?.title || "Fanith Blog",
+        },
+      ],
+      type: "article",
+    },
+
+    twitter: {
+      card: "summary_large_image",
+      title: blog?.title || "Fanith Blog",
+      description:
+        blog?.metaDescription ||
+        blog?.description ||
+        "Latest cricket updates and match reports from Fanith.",
+      images: [
+        blog?.image || "/assets/images/blog/fanith_blog_alternate_image.webp",
+      ],
+    },
     };
   } catch (error) {
     return {

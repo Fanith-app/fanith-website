@@ -61,6 +61,7 @@ export default function PartnersAndFeatures() {
         src={item.src}
         alt="Partner logo"
         fill
+        loading="lazy" decoding="async"
         className="object-contain"
       />
     </Link>

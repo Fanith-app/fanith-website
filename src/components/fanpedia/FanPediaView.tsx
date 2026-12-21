@@ -247,7 +247,7 @@ function PlayerSearchBox({
                   >
                     <div className="h-8 w-8 shrink-0 overflow-hidden rounded-full bg-white/10">
                       {p.imageUrl ? (
-                        <Image src={p.imageUrl} alt={p.fullName} width={32} height={32} className="h-full w-full object-cover" />
+                        <Image src={p.imageUrl} alt={p.fullName} width={32} height={32} className="h-full w-full object-cover" loading="lazy" decoding="async" />
                       ) : null}
                     </div>
                     <div className="min-w-0 flex-1">
@@ -543,10 +543,10 @@ export default function FanPediaView({
                 <div className="relative mt-6 flex items-end justify-between gap-5">
                   <div className="space-y-2">
                     <a href="https://play.google.com/store/apps/details?id=com.fanithapp" target="_blank" rel="noopener noreferrer">
-                      <Image src="/assets/images/Google-Play-Features.png" alt="Get it on Google Play" width={180} height={53} className="h-auto w-45" />
+                      <Image src="/assets/images/Google-Play-Features.png" alt="Get it on Google Play" width={180} height={53} className="h-auto w-45" loading="lazy" decoding="async" />
                     </a>
                     <a href="https://apps.apple.com/in/app/fanith/id6760101126" target="_blank" rel="noopener noreferrer">
-                      <Image src="/assets/images/App-Store-Features.png" alt="Download on the App Store" width={180} height={53} className="h-auto w-45" />
+                      <Image src="/assets/images/App-Store-Features.png" alt="Download on the App Store" width={180} height={53} className="h-auto w-45" loading="lazy" decoding="async" />
                     </a>
                   </div>
                   <div className="flex flex-col items-center gap-2">
@@ -556,6 +556,7 @@ export default function FanPediaView({
                         alt="Scan Fanith QR Code"
                         width={96}
                         height={96}
+                        loading="lazy" decoding="async"
                         className="aspect-square h-full w-full object-contain"
                       />
                     </div>
@@ -571,7 +572,7 @@ export default function FanPediaView({
                     <div className="flex items-center gap-3">
                       <div className="h-10 w-10 overflow-hidden rounded-full bg-white/10">
                         {selectedPost.author?.profilePhoto ? (
-                          <Image src={selectedPost.author.profilePhoto} alt={selectedPost.author.fullName || selectedPost.author.username || "Author"} width={40} height={40} className="h-full w-full object-cover" />
+                          <Image src={selectedPost.author.profilePhoto} alt={selectedPost.author.fullName || selectedPost.author.username || "Author"} width={40} height={40} className="h-full w-full object-cover" loading="lazy" decoding="async" />
                         ) : (
                           <div className="h-full w-full bg-white/10" />
                         )}
@@ -586,7 +587,7 @@ export default function FanPediaView({
                         selectedPost.mediaType?.toUpperCase() === "VIDEO" ? (
                           <video src={selectedPost.mediaUrl} controls className="h-77.5 w-full rounded-lg bg-black object-cover" />
                         ) : (
-                          <Image src={selectedPost.mediaUrl} alt={selectedPost.caption || "Trending post media"} width={960} height={540} className="h-77.5 w-full rounded-lg object-cover" />
+                          <Image src={selectedPost.mediaUrl} alt={selectedPost.caption || "Trending post media"} width={960} height={540} className="h-77.5 w-full rounded-lg object-cover" loading="lazy" decoding="async" />
                         )
                       ) : (
                         <div className="flex min-h-45 items-center rounded-lg bg-black/35 p-4">
@@ -608,7 +609,7 @@ export default function FanPediaView({
                       {playerLoading ? (
                         <Skel className="h-14 w-14 rounded-md" />
                       ) : (
-                        <Image src={selectedPlayer?.imageUrl || "/assets/images/fan-img1.png"} alt={selectedPlayer?.fullName || "Player"} width={80} height={80} className="h-20 w-20 rounded-md border border-[#E6252A] object-cover" />
+                        <Image src={selectedPlayer?.imageUrl || "/assets/images/fan-img1.png"} alt={selectedPlayer?.fullName || "Player"} width={80} height={80} className="h-20 w-20 rounded-md border border-[#E6252A] object-cover" loading="lazy" decoding="async" />
                       )}
                       <div className="flex-1">
                         {playerLoading ? (
@@ -857,7 +858,7 @@ export default function FanPediaView({
                   ) : topPlayers.slice(0, 5).map((p, i) => {
                     const row = (
                       <>
-                        <div className="flex items-center gap-2"><span className="w-4 text-xs text-white/60">{i + 1}</span><div className="h-7 w-7 overflow-hidden rounded-full bg-white/10">{p.imageUrl && <Image src={p.imageUrl} alt={p.fullName} width={28} height={28} className="h-full w-full object-cover" />}</div><div><p className="text-xs">{p.fullName}</p><p className="text-[10px] text-white/55">{p.currentTeamName || "-"}</p></div></div>
+                        <div className="flex items-center gap-2"><span className="w-4 text-xs text-white/60">{i + 1}</span><div className="h-7 w-7 overflow-hidden rounded-full bg-white/10">{p.imageUrl && <Image src={p.imageUrl} alt={p.fullName} width={28} height={28} className="h-full w-full object-cover" loading="lazy" decoding="async" />}</div><div><p className="text-xs">{p.fullName}</p><p className="text-[10px] text-white/55">{p.currentTeamName || "-"}</p></div></div>
                         <p className="text-xs font-semibold">{compact(p.totalPoints)}</p>
                       </>
                     );
@@ -896,7 +897,7 @@ export default function FanPediaView({
                     ))
                   ) : topTeams.slice(0, 3).map((t, i) => (
                     <div key={t.id} className="flex cursor-pointer items-center justify-between rounded-lg bg-white/5 p-2">
-                      <div className="flex items-center gap-2"><span className="w-4 text-xs text-white/60">{i + 1}</span><div className="h-7 w-7 overflow-hidden rounded-full bg-white/10">{t.logoUrl && <Image src={t.logoUrl} alt={t.name} width={28} height={28} className="h-full w-full object-cover" />}</div><div><p className="text-xs">{t.name}</p></div></div>
+                      <div className="flex items-center gap-2"><span className="w-4 text-xs text-white/60">{i + 1}</span><div className="h-7 w-7 overflow-hidden rounded-full bg-white/10">{t.logoUrl && <Image src={t.logoUrl} alt={t.name} width={28} height={28} className="h-full w-full object-cover" loading="lazy" decoding="async" />}</div><div><p className="text-xs">{t.name}</p></div></div>
                       <p className="text-xs font-semibold">{compact(t.lifetimePoints)} <span className="text-[10px] text-white/60">Pts</span></p>
                     </div>
                   ))}

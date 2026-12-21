@@ -185,6 +185,7 @@ export default function MeetTheTeam({ members }: MeetTheTeamProps) {
                       width={128}
                       height={128}
                       className="object-cover"
+                      loading="lazy" decoding="async"
                     />
                   </motion.div>
 

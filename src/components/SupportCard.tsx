@@ -27,6 +27,7 @@ export default function SupportCard({
             alt="Card-icon" 
             width={80} 
             height={80}
+            loading="lazy" decoding="async"
           />
         </div>
 

@@ -51,6 +51,7 @@ const readTime = blog?.readTime
       <img
         src={blog.thumbnailUrl}
         alt={blog.title}
+        loading="lazy" decoding="async"
         className="w-full rounded-lg mb-6"
       />
 

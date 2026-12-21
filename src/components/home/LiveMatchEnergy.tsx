@@ -128,11 +128,12 @@ export default function LiveMatchEnergy() {
             <motion.img
               key={slide.image}
               src={slide.image}
-              alt="slide"
+              alt={slide.title}
               initial={{ scale: 0.9, opacity: 0 }}
               animate={{ scale: 1, opacity: 1 }}
               transition={{ duration: 0.6 }}
               className="max-h-130 w-auto object-contain"
+              loading={index === 0 ? 'eager' : 'lazy'} decoding="async"
             />
           </div>
         </motion.div>

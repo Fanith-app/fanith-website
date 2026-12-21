@@ -1,9 +1,9 @@
 "use client";
 
 import { Card, CardContent } from "@/components/ui/card";
+import { BASE_URL } from "@/src/api/endpoint";
 import { motion } from "framer-motion";
 import Image from "next/image";
-import { BASE_URL } from "@/src/api/endpoint";
 import Link from "next/link";
 import { useEffect, useState } from "react";
 
@@ -125,6 +125,7 @@ export default function FanCommunity() {
                       src={article.thumbnailUrl || "/assets/images/stadium1.png"}
                       alt={article.title}
                       fill
+                      loading="lazy" decoding="async"
                       className="object-cover transition-transform duration-500 group-hover:scale-105"
                     />
                   </div>

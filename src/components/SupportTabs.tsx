@@ -11,9 +11,9 @@ import {
 } from "@/components/ui/select";
 import { Textarea } from "@/components/ui/textarea";
 import { _makeUnauthenticatedPostRequest } from "@/src/api/api";
-import type { ApiError } from "@/src/types/api";
 import endpoints from "@/src/api/endpoint";
 import { useCenterPopup } from "@/src/context/CenterPopupContext";
+import type { ApiError } from "@/src/types/api";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { AnimatePresence, motion } from "framer-motion";
 import Image from "next/image";
@@ -200,6 +200,7 @@ export default function SupportTabs() {
                   alt="Support Illustration"
                   width={400}
                   height={300}
+                  loading="lazy" decoding="async"
                 />
               </motion.div>
             </motion.div>

@@ -185,7 +185,7 @@ export default function OurStory({
                 delay: 0.3
               }}
             >
-              <Image src={image} alt="Founder" fill className="object-cover rounded-xl" />
+              <Image src={image} alt="Founder" fill className="object-cover rounded-xl" loading="lazy" decoding="async" />
             </motion.div>
           </motion.div>
         </motion.div>
@@ -230,7 +230,7 @@ export default function OurStory({
                 delay: 0.3
               }}
             >
-              <Image src={coFounderImage} alt="Founder" fill className="object-cover rounded-xl" />
+              <Image src={coFounderImage} alt="Co-Founder" fill className="object-cover rounded-xl" loading="lazy" decoding="async" />
             </motion.div>
           </motion.div>
           {/* Text */}

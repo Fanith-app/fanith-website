@@ -268,6 +268,7 @@ export default function HowItWorks() {
                         src={article.icon || "/assets/images/stadium1.png"}
                         alt={article.title}
                         fill
+                        loading="lazy" decoding="async"
                         className="object-cover transition-transform duration-500 group-hover:scale-105"
                       />
                     </div>

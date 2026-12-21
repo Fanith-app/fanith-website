@@ -71,7 +71,7 @@ export default function DownloadSecondSection({
                 delay: 0.3
               }}
             >
-              <Image src={image} alt="Founder" fill className="object-cover" />
+              <Image src={image} alt="Founder" fill className="object-cover" loading="lazy" decoding="async" />
             </motion.div>
           </motion.div>
           {/* Text */}
@@ -162,19 +162,19 @@ export default function DownloadSecondSection({
     px-8 py-6
   ">
 
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-6 text-center items-center items-stretch">
+            <div className="grid grid-cols-2 md:grid-cols-4 gap-6 text-center items-center">
 
               {/* Item 1 */}
               <div className="flex flex-col items-center justify-center space-y-2 md:border-r-2 md:border-white/50 px-2 h-full">
                 <p className="text-[#c3c3c3] tracking-wider flex justify-start items-center gap-2">
-                  <span><img src="/assets/svg/one-big-star.svg" alt="Star" className="w-6 h-auto" /></span><span className="text-[22px]">4.8</span><span><img src="/assets/svg/5-star.svg" alt="Star" className="w-23 h-auto" /></span>
+                  <span><img src="/assets/svg/one-big-star.svg" alt="Star" className="w-6 h-auto" loading="lazy" decoding="async" /></span><span className="text-[22px]">4.8</span><span><img src="/assets/svg/5-star.svg" alt="Star" className="w-23 h-auto" /></span>
                 </p>
                 <p className="text-[#c3c3c3] text-md tracking-wider">App Store rating</p>
               </div>
 
               {/* Item 2 */}
               <div className="flex flex-col items-center justify-center space-y-2 md:border-r-2 md:border-white/50 px-2 h-full">
-                <div><img src="/assets/svg/watch-matches.svg" alt="Best place to watch matches together" className="w-11 h-full" /></div>
+                <div><img src="/assets/svg/watch-matches.svg" alt="Best place to watch matches together" className="w-11 h-full" loading="lazy" decoding="async" /></div>
                 <p className="text-[#c3c3c3] text-md tracking-wider">
                   Best place to watch matches together
                 </p>
@@ -182,7 +182,7 @@ export default function DownloadSecondSection({
 
               {/* Item 3 */}
               <div className="flex flex-col items-center justify-center space-y-2 md:border-r-2 md:border-white/50 px-2 h-full">
-                <div><img src="/assets/svg/stats-and-chats.svg" alt="Stats + chat in one screen" className="w-11 h-full" /></div>
+                <div><img src="/assets/svg/stats-and-chats.svg" alt="Stats + chat in one screen" className="w-11 h-full" loading="lazy" decoding="async" /></div>
                 <p className="text-[#c3c3c3] text-md tracking-wider">
                   Stats + chat in one screen
                 </p>
@@ -190,7 +190,7 @@ export default function DownloadSecondSection({
 
               {/* Item 4 */}
               <div className="flex flex-col items-center justify-center space-y-2 px-2 h-full">
-                <div><img src="/assets/svg/watching-with-friends.svg" alt="Feels like watching with friends" className="w-11 h-full" /></div>
+                <div><img src="/assets/svg/watching-with-friends.svg" alt="Feels like watching with friends" className="w-11 h-full" loading="lazy" decoding="async" /></div>
                 <p className="text-[#c3c3c3] text-md tracking-wider">
                   Feels like watching with friends
                 </p>

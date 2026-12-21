@@ -139,15 +139,15 @@ const page = () => {
         <div className="absolute inset-0 bg-black/55" />
         <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/45 to-black/15" />
 
-        <div className="relative mx-auto flex min-h-[calc(100vh-110px)] w-full max-w-[1280px] items-center px-6 pb-16 pt-28 md:px-10 md:pt-32 lg:px-16">
+        <div className="relative mx-auto flex min-h-[calc(100vh-110px)] w-full max-w-7xl items-center px-6 pb-16 pt-28 md:px-10 md:pt-32 lg:px-16">
           <div className="grid w-full grid-cols-1 items-start gap-10 lg:grid-cols-[minmax(0,1fr)_420px]">
-            <section className="max-w-[680px]">
+            <section className="max-w-170">
               <h1 className={`${outfitExtraBold.className} text-[56px] leading-[0.98] tracking-normal text-white md:text-[72px]`}>
                 <span className="block">Collaborate.</span>
                 <span className="block">Engage.</span>
                 <span className="block text-[#E31E24]">Create Impact.</span>
               </h1>
-              <p className="mt-6 max-w-[640px] text-[20px] leading-[1.5] text-[#D0D0D0]">
+              <p className="mt-6 max-w-160 text-[20px] leading-normal text-[#D0D0D0]">
                 Partner with Fanith and connect with millions of passionate sports fans. From live match moments to
                 fan conversations - your brand, right where the action happens.
               </p>
@@ -183,7 +183,7 @@ const page = () => {
       </section>
 
       <section className="border-t border-white/10 py-16">
-        <div className="mx-auto w-full max-w-[1280px] px-6 md:px-10 lg:px-16">
+        <div className="mx-auto w-full max-w-7xl px-6 md:px-10 lg:px-16">
           <h2 className={`${outfitBold.className} text-center text-[34px] leading-tight text-white`}>
             Ways Your Brand Can Collaborate
           </h2>
@@ -202,13 +202,14 @@ const page = () => {
                   </div>
                   <h3 className="text-[18px] font-bold leading-snug text-white">{title}</h3>
                 </div>
-                <p className="mt-3 min-h-[110px] text-[14px] font-normal leading-[1.5] text-[#9CA3AF]">{description}</p>
-                <div className="mt-4 h-[205px] overflow-hidden rounded-xl border border-white/5 bg-black p-2">
+                <p className="mt-3 min-h-27.5 text-[14px] font-normal leading-normal text-[#9CA3AF]">{description}</p>
+                <div className="mt-4 h-51.25 overflow-hidden rounded-xl border border-white/5 bg-black p-2">
                   <Image
                     src={image}
                     alt={title}
                     width={280}
                     height={360}
+                    loading="lazy" decoding="async"
                     className="h-full w-full rounded-lg object-cover object-center"
                   />
                 </div>
@@ -220,7 +221,7 @@ const page = () => {
       </section>
 
       <section className="border-t border-white/10 pb-20 pt-14">
-        <div className="mx-auto grid w-full max-w-[1280px] grid-cols-1 gap-10 px-6 md:px-10 lg:grid-cols-[1.1fr_1.35fr_0.8fr] lg:px-16">
+        <div className="mx-auto grid w-full max-w-7xl grid-cols-1 gap-10 px-6 md:px-10 lg:grid-cols-[1.1fr_1.35fr_0.8fr] lg:px-16">
           <div>
             <h3 className={`${outfitBold.className} text-[34px] leading-tight text-white`}>Something Epic Together</h3>
             <p className="mt-3 text-[15px] leading-[1.6] text-[#9CA3AF]">

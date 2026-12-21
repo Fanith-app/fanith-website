@@ -54,10 +54,11 @@ export default function HomeBanner() {
                 <img
                   src="/assets/images/Google-Play-Features.png"
                   alt="Google Play"
+                  loading="lazy"
+                  decoding="async"
                   className="h-auto w-auto cursor-pointer"
                 />
               </a>
-
               <a
                 href="https://apps.apple.com/in/app/fanith/id6760101126"
                 target="_blank"
@@ -66,6 +67,8 @@ export default function HomeBanner() {
                 <img
                   src="/assets/images/App-Store-Features.png"
                   alt="App Store"
+                  loading="lazy"
+                  decoding="async"
                   className="h-auto w-auto cursor-pointer"
                 />
               </a>
@@ -73,10 +76,10 @@ export default function HomeBanner() {
 
             {/* RATINGS */}
             <p className="mt-2 text-[#c3c3c3] flex items-center gap-2">
-              <img src="/assets/svg/one-big-star.svg" className="w-6 h-6" />
+              <img src="/assets/svg/one-big-star.svg" className="w-6 h-6" loading="lazy" decoding="async" />
               <span className="text-[22px]">4.8</span>
-              <img src="/assets/svg/5-star.svg" className="w-23 h-auto" />
-              <img src="/assets/svg/mobile.svg" className="w-5 h-5" />
+              <img src="/assets/svg/5-star.svg" className="w-23 h-auto" loading="lazy" decoding="async" />
+              <img src="/assets/svg/mobile.svg" className="w-5 h-5" loading="lazy" decoding="async" />
               <span className="text-[20px]">
                 Available on Android & iOS
               </span>
@@ -84,7 +87,7 @@ export default function HomeBanner() {
 
             {/* USERS */}
             <p className="mt-1 text-[#c3c3c3] flex items-center gap-2">
-              <img src="/assets/svg/fans-joined.svg" />
+              <img src="/assets/svg/fans-joined.svg" loading="lazy" decoding="async" />
               <span className="text-xl">50,000+ fans joined</span>
             </p>
 
@@ -105,6 +108,7 @@ export default function HomeBanner() {
             muted
             loop
             playsInline
+            preload="metadata"
           >
             <source
               src="/assets/videos/Welcome-To-Fanith.mp4"
