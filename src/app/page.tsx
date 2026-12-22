@@ -11,6 +11,7 @@ const jsonLd = {
   '@graph': [
     {
       '@type': 'Organization',
+      '@id': 'https://www.fanith.com/#organization',
       'name': 'Fanith',
       'url': 'https://www.fanith.com/',
       'logo': 'https://www.fanith.com/assets/images/Fanith_Logo.png',
@@ -23,8 +24,12 @@ const jsonLd = {
     },
     {
       '@type': 'MobileApplication',
+      '@id': 'https://www.fanith.com/#mobileapplication',
       'name': 'Fanith',
       'url': 'https://www.fanith.com/',
+      'publisher': {
+        '@id': 'https://www.fanith.com/#organization'
+      },
       'applicationCategory': 'SocialNetworkingApplication',
       'operatingSystem': 'Android, iOS',
       'downloadUrl': [
