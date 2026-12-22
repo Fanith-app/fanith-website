@@ -1,6 +1,10 @@
 
-const fs = require("fs");
-const path = require("path");
+import fs from "node:fs";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
 
 const publicApiBaseUrl = (
   process.env.NEXT_PUBLIC_API_URL ||
@@ -79,7 +83,8 @@ async function generateBlogSitemap() {
 ${urls}
 </urlset>`;
 
-  const outputPath = path.join(process.cwd(), "public", "blog-sitemap.xml");
+  // const outputPath = path.join(process.cwd(), "public", "blog-sitemap.xml");
+  const outputPath = path.join(__dirname, "..", "public", "blog-sitemap.xml");
 
   fs.writeFileSync(outputPath, sitemap.trim() + "\n", "utf8");
 
