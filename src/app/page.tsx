@@ -16,6 +16,8 @@ const jsonLd = {
       'url': 'https://www.fanith.com/',
       'logo': 'https://www.fanith.com/assets/images/Fanith_Logo.png',
       'sameAs': [
+        'https://play.google.com/store/apps/details?id=com.fanithapp',
+        'https://apps.apple.com/in/app/fanith/id6760101126',
         'https://www.facebook.com/people/Fanith/61585037715830/',
         'https://x.com/fanith_app/',
         'https://www.instagram.com/fanith.app/',

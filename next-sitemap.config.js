@@ -58,6 +58,7 @@ module.exports = {
     "/football/*",
     "/kabaddi/*",
     "/blog/*",
+    "/fanpedia/*/player/*",
 
     // The chunk routes are reachable through the player sitemap index; they
     // are sitemaps, not pages.
@@ -77,19 +78,61 @@ module.exports = {
       "https://www.fanith.com/blog-sitemap.xml",
     ],
 
+  
   robotsTxtOptions: {
     // ~25k player URLs are generated at request time rather than at build
-    // time, so Google is pointed at the live index instead.
+      // time, so Google is pointed at the live index instead.
     additionalSitemaps: isDevPreview
       ? []
       : [
-      "https://www.fanith.com/sitemap-players.xml",
-      "https://www.fanith.com/blog-sitemap.xml",
-      ],
-    ...(isDevPreview
-      ? { policies: [{ userAgent: "*", disallow: "/" }] }
-      : {}),
+          "https://www.fanith.com/sitemap-players.xml",
+          "https://www.fanith.com/blog-sitemap.xml",
+        ],
+
+    policies: isDevPreview
+      ? [
+          {
+            userAgent: "*",
+            disallow: "/",
+          },
+        ]
+      : [
+          {
+            userAgent: "*",
+            allow: "/",
+          },
+          {
+            userAgent: "GPTBot",
+            allow: "/",
+          },
+          {
+            userAgent: "ClaudeBot",
+            allow: "/",
+          },
+          {
+            userAgent: "PerplexityBot",
+            allow: "/",
+          },
+          {
+            userAgent: "Google-Extended",
+            allow: "/",
+          },
+        ],
   },
+
+  // robotsTxtOptions: {
+  //   // ~25k player URLs are generated at request time rather than at build
+  //   // time, so Google is pointed at the live index instead.
+  //   additionalSitemaps: isDevPreview
+  //     ? []
+  //     : [
+  //     "https://www.fanith.com/sitemap-players.xml",
+  //     "https://www.fanith.com/blog-sitemap.xml",
+  //     ],
+  //   ...(isDevPreview
+  //     ? { policies: [{ userAgent: "*", disallow: "/" }] }
+  //     : {}),
+  // },
 
   // For adding dynamic blogs
   // additionalPaths: async () => {

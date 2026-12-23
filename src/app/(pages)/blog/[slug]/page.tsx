@@ -92,13 +92,34 @@ export async function generateMetadata({
   }
 }
 
+
 export default async function Page({
   params,
 }: {
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
-    const breadcrumbLd = {
+
+  const pageUrl = `https://www.fanith.com/blog/${slug}`;
+
+  // Fetch blog data for server-side Article schema
+  let blog: any = null;
+
+  try {
+    const res = await fetch(`${BASE_URL}public/blogs/${slug}`, {
+      next: { revalidate: 60 },
+    });
+
+    if (res.ok) {
+      const payload = await res.json();
+      blog = payload?.data ?? null;
+    }
+  } catch (error) {
+    console.error("Blog schema data fetch failed:", error);
+  }
+
+  // Existing Breadcrumb schema
+  const breadcrumbLd = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: [
@@ -118,19 +139,108 @@ export default async function Page({
         "@type": "ListItem",
         position: 3,
         name: slug,
-        item: `https://www.fanith.com/blog/${slug}`,
+        item: pageUrl,
       },
     ],
   };
+
+  // Article schema
+  const publishedDate = blog?.publishedAt
+    ? new Date(blog.publishedAt)
+    : null;
+
+  const modifiedDate = blog?.updatedAt
+    ? new Date(blog.updatedAt)
+    : publishedDate;
+
+  const isValidDate = (date: Date | null) =>
+    date !== null && !Number.isNaN(date.getTime());
+
+  const articleLd =
+    blog?.title && isValidDate(publishedDate)
+      ? {
+          "@context": "https://schema.org",
+          "@type": "BlogPosting",
+          headline: blog.title,
+          datePublished: publishedDate!.toISOString(),
+          dateModified: isValidDate(modifiedDate)
+            ? modifiedDate!.toISOString()
+            : publishedDate!.toISOString(),
+          description: blog.description || blog.metaDescription,
+          image: blog.thumbnailUrl,
+          mainEntityOfPage: {
+            "@type": "WebPage",
+            "@id": pageUrl,
+          },
+          ...(blog.category?.name
+            ? { articleSection: blog.category.name }
+            : {}),
+        }
+      : null;
+
   return (
     <>
-    <script
+      <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(breadcrumbLd).replace(/</g, "\\u003c"),
         }}
       />
-    <BlogDetail slug={slug} />
+
+      {articleLd && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(articleLd).replace(/</g, "\\u003c"),
+          }}
+        />
+      )}
+
+      <BlogDetail slug={slug} />
     </>
   );
 }
+
+
+// export default async function Page({
+//   params,
+// }: {
+//   params: Promise<{ slug: string }>;
+// }) {
+//   const { slug } = await params;
+//     const breadcrumbLd = {
+//     "@context": "https://schema.org",
+//     "@type": "BreadcrumbList",
+//     itemListElement: [
+//       {
+//         "@type": "ListItem",
+//         position: 1,
+//         name: "Home",
+//         item: "https://www.fanith.com/",
+//       },
+//       {
+//         "@type": "ListItem",
+//         position: 2,
+//         name: "Blog",
+//         item: "https://www.fanith.com/blog",
+//       },
+//       {
+//         "@type": "ListItem",
+//         position: 3,
+//         name: slug,
+//         item: `https://www.fanith.com/blog/${slug}`,
+//       },
+//     ],
+//   };
+//   return (
+//     <>
+//     <script
+//         type="application/ld+json"
+//         dangerouslySetInnerHTML={{
+//           __html: JSON.stringify(breadcrumbLd).replace(/</g, "\\u003c"),
+//         }}
+//       />
+//     <BlogDetail slug={slug} />
+//     </>
+//   );
+// }
