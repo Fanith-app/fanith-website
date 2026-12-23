@@ -6,6 +6,11 @@ import BlogDetail from "./BlogDetail";
 /** Slugs outside generateStaticParams render on demand rather than 404. */
 export const dynamicParams = true;
 
+type BlogSchemaData = Blog & {
+  updatedAt?: string;
+  metaDescription?: string;
+};
+
 /**
  * Prebuilds known blog slugs. If the API is unreachable or answers with a
  * non-JSON error page, the build still succeeds and every slug renders on
@@ -103,7 +108,8 @@ export default async function Page({
   const pageUrl = `https://www.fanith.com/blog/${slug}`;
 
   // Fetch blog data for server-side Article schema
-  let blog: any = null;
+  // let blog: any = null;
+  let blog: BlogSchemaData | null = null;
 
   try {
     const res = await fetch(`${BASE_URL}public/blogs/${slug}`, {
