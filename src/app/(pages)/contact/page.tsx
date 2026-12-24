@@ -9,6 +9,21 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://www.fanith.com/contact",
   },
+  openGraph: {
+  title: "Contact Fanith – Support, Partnerships & Brand Sponsorships",
+  description: "Reach out to the Fanith team for app support, brand partnerships, or sponsorship opportunities. We're here to help cricket fans and partners alike.",
+  url: "https://www.fanith.com/contact",
+  siteName: "Fanith",
+  images: ["/assets/images/mobileImage.png"],
+  locale: "en_IN",
+  type: "website",
+},
+twitter: {
+  card: "summary_large_image",
+  title: "Contact Fanith – Support, Partnerships & Brand Sponsorships",
+  description: "Contact Fanith for app support, partnerships and sponsorship opportunities.",
+  images: ["/assets/images/mobileImage.png"],
+},
 }
 
 const breadcrumbSchema = {

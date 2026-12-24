@@ -14,6 +14,21 @@ export const metadata: Metadata = {
   description:
     "Explore player, team, league and tribe stats on Fanith Fan Pedia. Career numbers, milestones, leaderboards and trending fan posts.",
   alternates: { canonical: "https://www.fanith.com/fanpedia" },
+  openGraph: {
+  title: "Fan Pedia — Cricket Player & Team Stats | Fanith",
+  description: "Explore player, team, league and tribe stats on Fanith Fan Pedia. Career numbers, milestones, leaderboards and trending fan posts.",
+  url: "https://www.fanith.com/fanpedia",
+  siteName: "Fanith",
+  images: ["/assets/images/mobileImage.png"],
+  locale: "en_IN",
+  type: "website",
+},
+twitter: {
+  card: "summary_large_image",
+  title: "Fan Pedia — Cricket Player & Team Stats | Fanith",
+  description: "Explore player, team, league and tribe stats on Fanith Fan Pedia.",
+  images: ["/assets/images/mobileImage.png"],
+},
 };
 
 const breadcrumbSchema = {

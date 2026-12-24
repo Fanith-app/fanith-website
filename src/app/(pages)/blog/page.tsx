@@ -7,6 +7,21 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://www.fanith.com/blog",
   },
+  openGraph: {
+  title: "Fanith Blog – IPL Match Highlights, Fan Stories & Cricket Updates",
+  description: "Read IPL match highlights, fan stories, commentary recaps, and Fanith platform news. Stay in the game with fresh cricket content from the Fanith community.",
+  url: "https://www.fanith.com/blog",
+  siteName: "Fanith",
+  images: ["/assets/images/mobileImage.png"],
+  locale: "en_IN",
+  type: "website",
+},
+twitter: {
+  card: "summary_large_image",
+  title: "Fanith Blog – IPL Match Highlights, Fan Stories & Cricket Updates",
+  description: "Read IPL match highlights, fan stories, commentary recaps, and Fanith platform news.",
+  images: ["/assets/images/mobileImage.png"],
+},
 }
 
 const breadcrumbSchema = {

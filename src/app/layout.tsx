@@ -25,6 +25,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://www.fanith.com"),
   title: "Fanith – Live IPL Fan Rooms, Chat & Cricket Fan Community App",
   description: "Join Fanith — India's #1 cricket fan app. Chat live in IPL Fan Rooms, support your Fan Tribe, earn FanDom points, and experience every match with fans like you. Download free on Android & iOS.",
   icons: {
@@ -36,14 +37,7 @@ export const metadata: Metadata = {
       "Join Fanith and experience live IPL fan rooms, cricket chats, FanDom points, FanPedia and an engaging cricket fan community.",
     url: "https://www.fanith.com/",
     siteName: "Fanith",
-    images: [
-      {
-        url: "assets/images/mobileImage.png",
-        width: 1200,
-        height: 630,
-        alt: "Fanith Cricket Fan Community App",
-      },
-    ],
+    images: ["/assets/images/mobileImage.png"],
     locale: "en_IN",
     type: "website",
   },

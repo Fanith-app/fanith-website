@@ -7,6 +7,21 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://www.fanith.com/faq",
   },
+  openGraph: {
+  title: "Fanith FAQ – Fan Room, FanDom, App Install & Feature Help",
+  description: "Got questions about Fanith? Find answers on how to download the app, join live IPL Fan Rooms, earn FanDom badges, set up your profile, and brand partnership info.",
+  url: "https://www.fanith.com/faq",
+  siteName: "Fanith",
+  images: ["/assets/images/mobileImage.png"],
+  locale: "en_IN",
+  type: "website",
+},
+twitter: {
+  card: "summary_large_image",
+  title: "Fanith FAQ – Fan Room, FanDom, App Install & Feature Help",
+  description: "Find answers about Fanith app installation, Fan Rooms, FanDom badges and more.",
+  images: ["/assets/images/mobileImage.png"],
+},
 }
 
 const breadcrumbSchema = {

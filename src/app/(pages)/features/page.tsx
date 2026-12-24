@@ -12,6 +12,21 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://www.fanith.com/features",
   },
+  openGraph: {
+  title: "Fanith Features – Fan Room, FanPedia, FanDom & Live Match Chat",
+  description: "Explore Fanith's features — live IPL match chat rooms, real-time polls, FanPedia player stats, FanDom badges, and Fan Tribe leaderboards. Everything a cricket fan needs in one app.",
+  url: "https://www.fanith.com/features",
+  siteName: "Fanith",
+  images: ["/assets/images/mobileImage.png"],
+  locale: "en_IN",
+  type: "website",
+},
+twitter: {
+  card: "summary_large_image",
+  title: "Fanith Features – Fan Room, FanPedia, FanDom & Live Match Chat",
+  description: "Explore Fanith's features — live IPL match chat rooms, real-time polls, FanPedia player stats, FanDom badges, and Fan Tribe leaderboards.",
+  images: ["/assets/images/mobileImage.png"],
+},
 };
 
 const breadcrumbSchema = {

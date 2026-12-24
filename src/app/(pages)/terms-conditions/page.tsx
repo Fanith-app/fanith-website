@@ -8,6 +8,21 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://www.fanith.com/terms-conditions",
   },
+  openGraph: {
+  title: "Terms & Conditions | Fanith – App Usage Terms",
+  description: "Review Fanith’s Terms & Conditions to understand the rules, responsibilities, and guidelines for using our cricket fan community app, website, live fan rooms, and related services.",
+  url: "https://www.fanith.com/terms-conditions",
+  siteName: "Fanith",
+  images: ["/assets/images/mobileImage.png"],
+  locale: "en_IN",
+  type: "website",
+},
+twitter: {
+  card: "summary_large_image",
+  title: "Terms & Conditions | Fanith – App Usage Terms",
+  description: "Review Fanith’s Terms & Conditions to understand the rules, responsibilities, and guidelines for using our cricket fan community app, website, live fan rooms, and related services.",
+  images: ["/assets/images/mobileImage.png"],
+},
 };
 
 const breadcrumbSchema = {

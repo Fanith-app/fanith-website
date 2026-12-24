@@ -8,6 +8,21 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://www.fanith.com/privacy-policy",
   },
+  openGraph: {
+  title: "Privacy Policy | Fanith – Data Protection & Privacy",
+  description: "Read Fanith’s Privacy Policy to understand how we collect, use, store, and protect your personal information when you use our cricket fan community app and website.",
+  url: "https://www.fanith.com/privacy-policy",
+  siteName: "Fanith",
+  images: ["/assets/images/mobileImage.png"],
+  locale: "en_IN",
+  type: "website",
+},
+twitter: {
+  card: "summary_large_image",
+  title: "Privacy Policy | Fanith – Data Protection & Privacy",
+  description: "Read Fanith’s Privacy Policy to understand how we collect, use, store, and protect your personal information when you use our cricket fan community app and website.",
+  images: ["/assets/images/mobileImage.png"],
+},
 };
 
 const breadcrumbSchema = {

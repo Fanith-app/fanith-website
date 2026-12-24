@@ -12,6 +12,21 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://www.fanith.com/download",
   },
+  openGraph: {
+  title: "Download Fanith App – Live Cricket Fan Chat for Android & iOS",
+  description: "Download the Fanith app on Android or iOS. Join live IPL Fan Rooms, chat with cricket fans in real time, earn badges, and never miss a match moment. Free to download.",
+  url: "https://www.fanith.com/download",
+  siteName: "Fanith",
+  images: ["/assets/images/mobileImage.png"],
+  locale: "en_IN",
+  type: "website",
+},
+twitter: {
+  card: "summary_large_image",
+  title: "Download Fanith App – Live Cricket Fan Chat for Android & iOS",
+  description: "Download Fanith on Android or iOS and join live cricket fan rooms.",
+  images: ["/assets/images/mobileImage.png"],
+},
 }
 
 const breadcrumbSchema = {

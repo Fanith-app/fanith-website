@@ -46,6 +46,21 @@ export const metadata: Metadata = {
   alternates: {
     canonical: 'https://www.fanith.com/brand-collaboration',
   },
+  openGraph: {
+  title: "Brand Collaboration - Fanith",
+  description: "Partner and collaborate with Fanith, India's premier cricket fan community platform.",
+  url: "https://www.fanith.com/brand-collaboration",
+  siteName: "Fanith",
+  images: ["/assets/images/mobileImage.png"],
+  locale: "en_IN",
+  type: "website",
+},
+twitter: {
+  card: "summary_large_image",
+  title: "Brand Collaboration - Fanith",
+  description: "Partner and collaborate with Fanith, India's premier cricket fan community platform.",
+  images: ["/assets/images/mobileImage.png"],
+},
 };
 
 const breadcrumbSchema = {

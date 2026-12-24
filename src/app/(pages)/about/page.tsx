@@ -12,6 +12,21 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://www.fanith.com/about",
   },
+  openGraph: {
+  title: "About Fanith – The Story Behind India's Cricket Fan Community App",
+  description: "Learn about Fanith's mission to bring stadium energy to every cricket fan's screen. Meet the founders and team building India's most passionate sports fan community.",
+  url: "https://www.fanith.com/about",
+  siteName: "Fanith",
+  images: ["/assets/images/mobileImage.png"],
+  locale: "en_IN",
+  type: "website",
+},
+twitter: {
+  card: "summary_large_image",
+  title: "About Fanith – The Story Behind India's Cricket Fan Community App",
+  description: "Learn about Fanith's mission and the team building its cricket fan community.",
+  images: ["/assets/images/mobileImage.png"],
+},
 }
 
 const breadcrumbSchema = {
