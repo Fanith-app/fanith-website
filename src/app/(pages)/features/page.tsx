@@ -7,13 +7,13 @@ import LiveMatchEnergy from "@/src/components/home/LiveMatchEnergy";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Fanith Features – Fan Room, FanPedia, FanDom & Live Match Chat",
+  title: "	Fanith Features – Live Match Chat, Polls & Player Stats",
   description: "Explore Fanith's features — live IPL match chat rooms, real-time polls, FanPedia player stats, FanDom badges, and Fan Tribe leaderboards. Everything a cricket fan needs in one app.",
   alternates: {
     canonical: "https://www.fanith.com/features",
   },
   openGraph: {
-  title: "Fanith Features – Fan Room, FanPedia, FanDom & Live Match Chat",
+  title: "	Fanith Features – Live Match Chat, Polls & Player Stats",
   description: "Explore Fanith's features — live IPL match chat rooms, real-time polls, FanPedia player stats, FanDom badges, and Fan Tribe leaderboards. Everything a cricket fan needs in one app.",
   url: "https://www.fanith.com/features",
   siteName: "Fanith",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
 },
 twitter: {
   card: "summary_large_image",
-  title: "Fanith Features – Fan Room, FanPedia, FanDom & Live Match Chat",
+  title: "	Fanith Features – Live Match Chat, Polls & Player Stats",
   description: "Explore Fanith's features — live IPL match chat rooms, real-time polls, FanPedia player stats, FanDom badges, and Fan Tribe leaderboards.",
   images: ["/assets/images/mobileImage.png"],
 },
@@ -80,7 +80,7 @@ export default function FeaturesPage() {
       />
       <main className="w-full bg-[linear-gradient(121deg,rgba(158,29,29,0)_-23.79%,#0E0E0E_18.36%,#0E0E0E_79.09%,rgba(158,29,29,0)_124.81%)]">
       <Banner
-        title="The Ultimate Experience for Every Sports Fan"
+        title="Live Match Chat, Polls & Cricket Fan Features"
         description="Explore everything Fanith offers — from live match chat rooms to FanDom rewards and FanPedia player insights."
         backgroundImage="/assets/images/Features-Banner-Image.webp"
         // bottomcurve="lg:h-150 lg:[clip-path:ellipse(80%_90%_at_50%_0%)]"

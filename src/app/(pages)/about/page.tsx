@@ -59,7 +59,7 @@ const page = () => {
       />
     <main className='w-full'>
       <Banner
-        title="About Fanith"
+        title="About Fanith, India's Cricket Fan Community"
         description="A sports fan platform built to connect fans, celebrate passion, and bring stadium energy to your screen."
         backgroundImage="/assets/images/about-us-page-banner.webp"
         ctaText="Download App"

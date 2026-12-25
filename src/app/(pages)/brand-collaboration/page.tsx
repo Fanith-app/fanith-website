@@ -158,9 +158,9 @@ const page = () => {
           <div className="grid w-full grid-cols-1 items-start gap-10 lg:grid-cols-[minmax(0,1fr)_420px]">
             <section className="max-w-170">
               <h1 className={`${outfitExtraBold.className} text-[56px] leading-[0.98] tracking-normal text-white md:text-[72px]`}>
-                <span className="block">Collaborate.</span>
-                <span className="block">Engage.</span>
-                <span className="block text-[#E31E24]">Create Impact.</span>
+                <span className="block">Cricket</span>
+                <span className="block">Brand Sponsorships</span>
+                <span className="block text-[#E31E24]">& Collaborations</span>
               </h1>
               <p className="mt-6 max-w-160 text-[20px] leading-normal text-[#D0D0D0]">
                 Partner with Fanith and connect with millions of passionate sports fans. From live match moments to

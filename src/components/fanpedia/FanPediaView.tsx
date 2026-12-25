@@ -511,13 +511,9 @@ export default function FanPediaView({
             <aside className="rounded-xl border border-white/10 bg-black/40 p-4 backdrop-blur-md">
               <div className="mb-5 rounded-md bg-white/5 px-3 py-1 text-[10px]">FAN PEDIA</div>
               <h1 className="text-5xl font-bold leading-[0.95]">
-                Explore.
+                Cricket Player &
                 <br />
-                Analyze.
-                <br />
-                Celebrate
-                <br />
-                <span className="text-[#E6252A]">Fandom.</span>
+                <span className="text-[#E6252A]">Team Stats</span>
               </h1>
               <p className="mt-4 text-xs text-white/65">Dive into player, team, league and tribe stats.</p>
               <div className="mt-5">

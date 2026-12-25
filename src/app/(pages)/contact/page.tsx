@@ -59,7 +59,7 @@ const page = () => {
         {/* Keep the Banner content above the glow */}
         <div className="relative z-10"></div>
         <Banner
-          title="We're Here to Help"
+          title="Contact Fanith for Support & Partnerships"
           description="Whether you have product questions, need support, or want to partner with us, feel free to reach out."
           backgroundImage="/assets/images/contact-us.webp"
           // ctaText="Join Beta"

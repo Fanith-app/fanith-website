@@ -2,13 +2,13 @@ import BlogPageWrapper from "@/src/components/ui/BlogPageWrapper";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Fanith Blog – IPL Match Highlights, Fan Stories & Cricket Updates",
+  title: "	Fanith Blog – IPL Highlights, Fan Stories & Cricket News",
   description: "Read IPL match highlights, fan stories, commentary recaps, and Fanith platform news. Stay in the game with fresh cricket content from the Fanith community.",
   alternates: {
     canonical: "https://www.fanith.com/blog",
   },
   openGraph: {
-  title: "Fanith Blog – IPL Match Highlights, Fan Stories & Cricket Updates",
+  title: "	Fanith Blog – IPL Highlights, Fan Stories & Cricket News",
   description: "Read IPL match highlights, fan stories, commentary recaps, and Fanith platform news. Stay in the game with fresh cricket content from the Fanith community.",
   url: "https://www.fanith.com/blog",
   siteName: "Fanith",
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 },
 twitter: {
   card: "summary_large_image",
-  title: "Fanith Blog – IPL Match Highlights, Fan Stories & Cricket Updates",
+  title: "	Fanith Blog – IPL Highlights, Fan Stories & Cricket News",
   description: "Read IPL match highlights, fan stories, commentary recaps, and Fanith platform news.",
   images: ["/assets/images/mobileImage.png"],
 },

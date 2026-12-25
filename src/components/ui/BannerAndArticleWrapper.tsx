@@ -77,7 +77,7 @@ const BannerAndArticleWrapper = ({
   return (
     <main className="w-full">
       <Banner
-        title="From the Fan Community"
+        title="IPL Highlights, Fan Stories & Cricket News"
         description="Match highlights, fan stories, commentary recaps, and updates from the Fanith universe."
         backgroundImage="/assets/images/blog-page-banner.webp"
       >

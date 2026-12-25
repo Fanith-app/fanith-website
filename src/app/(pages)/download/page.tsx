@@ -59,7 +59,7 @@ const page = () => {
       />
     <main className='w-full'>
       <DownloadBanner
-        title="Download Fanith"
+        title="Download the Fanith Cricket Fan App"
         description="Follow the match, chat live, and share moments — all in one place."
         backgroundImage="/assets/images/download-banner.webp"
       />

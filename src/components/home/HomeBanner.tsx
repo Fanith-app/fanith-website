@@ -1,6 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
+import Image from "next/image";
 
 export default function HomeBanner() {
   return (
@@ -17,13 +18,22 @@ export default function HomeBanner() {
           transition={{ duration: 0.8, ease: "easeOut" }}
         >
 
-          {/* Background Image */}
-          <div
-            className="absolute inset-0 -z-10 bg-cover bg-center"
+          {/* Background Image */}/
+          <div className="absolute inset-0 -z-10">
+            <Image
+              src="/assets/images/Landing_Page_Banner.webp"
+              alt=""
+              fill
+              priority
+              sizes="100vw"
+              className="object-cover object-center"
+            />
+          </div>
+          {/* <div className="absolute inset-0 -z-10 bg-cover bg-center"
             style={{
               backgroundImage: "url('/assets/images/Landing_Page_Banner.webp')",
             }}
-          />
+          /> */}
 
           {/* Overlay */}
           <div className="absolute inset-0 bg-black/50 -z-10" />
@@ -109,6 +119,7 @@ export default function HomeBanner() {
             loop
             playsInline
             preload="metadata"
+            aria-hidden="true"
           >
             <source
               src="/assets/videos/Welcome-To-Fanith.mp4"

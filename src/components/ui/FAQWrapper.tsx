@@ -23,7 +23,7 @@ const FAQWrapper = () => {
         {/* Keep the Banner content above the glow */}
         <div className="relative z-10">
           <Banner
-            title="How Can We Help You?"
+            title="Fanith FAQs: App Help & Support"
             description="Find answers about installation, features, FanDom, FanPedia, policies, and beta testing."
             backgroundImage="/assets/images/faq-page-banner.webp"
             bottomcurve="lg:h-150 lg:[clip-path:ellipse(70%_90%_at_50%_0%)]  "
