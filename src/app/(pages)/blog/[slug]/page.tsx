@@ -68,7 +68,7 @@ export async function generateMetadata({
       siteName: "Fanith",
       images: [
         {
-          url: blog?.image || "/assets/images/blog/fanith_blog_alternate_image.webp",
+          url: blog?.thumbnailUrl || "/assets/images/blog/fanith_blog_alternate_image.webp",
           width: 1200,
           height: 630,
           alt: blog?.title || "Fanith Blog",
@@ -85,7 +85,7 @@ export async function generateMetadata({
         blog?.description ||
         "Latest cricket updates and match reports from Fanith.",
       images: [
-        blog?.image || "/assets/images/blog/fanith_blog_alternate_image.webp",
+        blog?.thumbnailUrl || "/assets/images/blog/fanith_blog_alternate_image.webp",
       ],
     },
     };

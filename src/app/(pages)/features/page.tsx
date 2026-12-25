@@ -48,6 +48,21 @@ const breadcrumbSchema = {
   ]
 };
 
+const mobileApplicationJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'MobileApplication',
+  '@id': 'https://www.fanith.com/#mobileapplication',
+  'name': 'Fanith',
+  'url': 'https://fanith.com/',
+  'applicationCategory': 'SocialNetworkingApplication',
+  'operatingSystem': 'Android, iOS',
+  'downloadUrl': [
+    'https://play.google.com/store/apps/details?id=com.fanithapp',
+    'https://apps.apple.com/in/app/fanith/id6760101126'
+  ],
+  'description': "Join Fanith — India's #1 cricket fan app. Chat live in IPL Fan Rooms, support your Fan Tribe, earn FanDom points, and experience every match with fans like you. Download free on Android & iOS."
+};
+
 export default function FeaturesPage() {
   return (
     <>
@@ -55,6 +70,12 @@ export default function FeaturesPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(breadcrumbSchema).replace(/</g, "\\u003c"),
+        }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(mobileApplicationJsonLd)
         }}
       />
       <main className="w-full bg-[linear-gradient(121deg,rgba(158,29,29,0)_-23.79%,#0E0E0E_18.36%,#0E0E0E_79.09%,rgba(158,29,29,0)_124.81%)]">
