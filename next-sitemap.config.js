@@ -114,6 +114,10 @@ module.exports = {
             allow: "/",
           },
           {
+            userAgent: "Perplexity-User",
+            allow: "/",
+          },
+          {
             userAgent: "Google-Extended",
             allow: "/",
           },
