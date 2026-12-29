@@ -42,13 +42,13 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   title: 'Brand Collaboration - Fanith',
-  description: "Partner and collaborate with Fanith, India's premier cricket fan community platform.",
+  description: "Reach cricket fans with Fanith. Explore brand takeovers, chat sponsorships, fan rewards, co-created contests and affiliate marketing.",
   alternates: {
     canonical: 'https://www.fanith.com/brand-collaboration',
   },
   openGraph: {
   title: "Brand Collaboration - Fanith",
-  description: "Partner and collaborate with Fanith, India's premier cricket fan community platform.",
+  description: "Reach cricket fans with Fanith. Explore brand takeovers, chat sponsorships, fan rewards, co-created contests and affiliate marketing.",
   url: "https://www.fanith.com/brand-collaboration",
   siteName: "Fanith",
   images: ["/assets/images/mobileImage.png"],
@@ -58,7 +58,7 @@ export const metadata: Metadata = {
 twitter: {
   card: "summary_large_image",
   title: "Brand Collaboration - Fanith",
-  description: "Partner and collaborate with Fanith, India's premier cricket fan community platform.",
+  description: "Reach cricket fans with Fanith. Explore brand takeovers, chat sponsorships, fan rewards, co-created contests and affiliate marketing.",
   images: ["/assets/images/mobileImage.png"],
 },
 };

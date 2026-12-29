@@ -347,6 +347,7 @@ function SupportForm() {
               "Bug Report",
               "Feature Request",
               "Account Issues",
+              "Account Deletion Request",
               "General Inquiry"
             ]}
             {...field}
